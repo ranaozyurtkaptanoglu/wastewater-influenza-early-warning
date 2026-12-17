@@ -1,0 +1,13 @@
+# secrets - never commit
+.env
+*.env
+*key*.txt
+firms_key.txt
+AIAgents.ipynb
+
+# local files
+.ipynb_checkpoints/
+__pycache__/
+saglik_db/
+*.db
+chroma*/
