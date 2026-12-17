@@ -1,0 +1,22 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+pytrends
+jupyter
+# notebook 02 only
+sqlalchemy
+psycopg2-binary
+imbalanced-learn
+xgboost
+tensorflow
+transformers
+sentencepiece
+torch
+requests
+chromadb
+wikipedia
+openai
+python-dotenv
